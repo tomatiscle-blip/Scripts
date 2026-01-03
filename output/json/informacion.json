@@ -1,0 +1,110 @@
+{
+    "3": {
+        "subcategorias": {
+            "3.10": {
+                "computo": {
+                    "V0-1": {
+                        "tipo": "estructural",
+                        "estructura": "viga continua",
+                        "continua": true,
+                        "es_voladizo": true,
+                        "fc": 20,
+                        "d_m": 0.56,
+                        "h_total_m": 0.59,
+                        "seccion": "0.20x0.59",
+                        "longitud_m": 20.0,
+                        "volumen_m3": 2.36,
+                        "materiales_calculados": {
+                            "hormigon_m3": 2.36,
+                            "Ø12_kg": 42.883,
+                            "Ø8_kg": 15.8,
+                            "Ø10_kg": 32.432,
+                            "Ø6_kg": 66.137,
+                            "peso_alambre_kg": 6.96,
+                            "nro_estribos": 174,
+                            "acero_total_kg": 164.212
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "PB": {
+        "subcategorias": {
+            "3.10": {
+                "computo": {
+                    "V0-1": {
+                        "tipo": "estructural",
+                        "estructura": "viga continua",
+                        "continua": true,
+                        "es_voladizo": true,
+                        "fc": 20,
+                        "d_m": 0.56,
+                        "h_total_m": 0.59,
+                        "seccion": "0.20x0.59",
+                        "longitud_m": 20.0,
+                        "volumen_m3": 2.36,
+                        "materiales_calculados": {
+                            "hormigon_m3": 2.36,
+                            "Ø12_kg": 42.883,
+                            "Ø8_kg": 15.8,
+                            "Ø10_kg": 32.432,
+                            "Ø6_kg": 66.137,
+                            "peso_alambre_kg": 6.96,
+                            "nro_estribos": 174,
+                            "acero_total_kg": 164.212
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "6": {
+        "descripcion": "Cubiertas",
+        "unidad": "m2",
+        "seleccion_usuario": "6.01",
+        "subcategorias": {
+            "6.01": {
+                "nombre": "Chapa N25 + correas",
+                "computo": {
+                    "TB-1": {
+                        "m2": 0.0,
+                        "materiales": {}
+                    },
+                    "TB-2": {
+                        "m2": 0.0,
+                        "materiales": {}
+                    },
+                    "TB-3": {
+                        "m2": 142.43,
+                        "materiales": {
+                            "cantidad_chapas": 12,
+                            "largo_chapa": 12.07,
+                            "cantidad_perfil": 17,
+                            "ml_perfil": 200.6,
+                            "tipo_perfil": "C100"
+                        }
+                    },
+                    "T1-1": {
+                        "m2": 20.12,
+                        "materiales": {
+                            "cantidad_chapas": 4,
+                            "largo_chapa": 5.03,
+                            "cantidad_perfil": 8,
+                            "ml_perfil": 32.0,
+                            "tipo_perfil": "C100"
+                        }
+                    }
+                }
+            },
+            "6.02": {
+                "nombre": "Chapa N25 color + correas",
+                "computo": {}
+            },
+            "6.05": {
+                "nombre": "Tejas francesas + madera",
+                "computo": {}
+            }
+        }
+    }
+}

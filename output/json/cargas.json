@@ -1,0 +1,49 @@
+{
+  "cargas_permanentes": {
+    "cubiertas": {
+      "Chapa_N25": { "peso_propio_kN_m2": 0.07 },
+      "Chapa_N25_color": { "peso_propio_kN_m2": 0.08 },
+      "Tejas_Francesas": { "peso_propio_kN_m2": 0.90 }
+    },
+    "cielorrasos": {
+      "Yeso_suspendido": { "peso_propio_kN_m2": 0.20 },
+      "Yeso_aplicado": { "peso_propio_kN_m2": 0.15 },
+      "Madera": { "peso_propio_kN_m2": 0.25 }
+    },
+    "Hormigones": {
+      "Hormigon_armado": { "peso_propio_kN_m3": 23.5 },
+      "Hormigon_sin_armar": { "peso_propio_kN_m3": 25 },
+      "Hormigon_cascotes": { "peso_propio_kN_m3": 18 },
+      "Hormigon_Poliestireno": { "peso_propio_kN_m3": 10.5  }
+    },
+    "Mamposteria_con_revoques": {
+      "Ladrillos_comunes": { "peso_propio_kN_m3": 17 },
+      "Ladrillos_huecos": { "peso_propio_kN_m3": 10.5 }
+    },
+    "Pisos": {
+      "Ceramica": { "peso_propio_kN_m2": 0.28 },
+      "Porcelanato": { "peso_propio_kN_m2": 0.20 },
+      "Madera_parquet": { "peso_propio_kN_m2": 0.15 } 
+    },
+    "Contrapisos": {
+      "Contrapiso_cascote": { "peso_propio_kN_m3": 16 },
+      "Contrapiso_piedra": { "peso_propio_kN_m3": 18 }
+    },
+    "aislante": {
+      "Poliestireno": { "peso_propio_kN_m2": 0.05 },
+      "Lana_Roca": { "peso_propio_kN_m2": 0.07 }
+    }
+  },
+  "sobrecargas_kN_m2": {
+    "cubierta_inaccesible": 1.0,
+    "azotea_terraza": 5.0,
+    "balcones": 5.0,
+    "oficina": 5.0,
+    "vivienda": 2.0
+  },
+  "factores_carga": {
+    "combinacion_1": { "D": 1.2, "L": 1.6, "W": 0.5 },
+    "combinacion_2": { "D": 1.0, "L": 1.5, "W": 0.7 }
+  },
+  "viento_kN_m2": 0.3
+}

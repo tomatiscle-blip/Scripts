@@ -1,0 +1,9 @@
+{
+  "C": {
+    "C100": { "nombre": "C100", "alto_mm": 100, "ancho_mm": 50, "peso_kg_m": 10.5, "inercia_cm4": 80 },
+    "C120": { "nombre": "C120", "alto_mm": 120, "ancho_mm": 60, "peso_kg_m": 12.0, "inercia_cm4": 110 }
+  },
+  "U": {
+    "U100": { "nombre": "U100", "alto_mm": 100, "ancho_mm": 50, "peso_kg_m": 9.8, "inercia_cm4": 75 }
+  }
+}

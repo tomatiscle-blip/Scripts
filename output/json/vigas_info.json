@@ -1,0 +1,444 @@
+{
+  "V0-1": {
+    "nombre_viga": "V0-1",
+    "nivel": "PB",
+    "dimensiones": {
+      "b": 0.2,
+      "h": 0.56,
+      "inercia": 0.0029269333333333345,
+      "longitud_total": 20.0
+    },
+    "materiales": {},
+    "propiedades_calculo": {
+      "fc": 20,
+      "Ec": 21019.0,
+      "fy": 420,
+      "rigidez_EI": 61521.21173333336
+    },
+    "tramos": {
+      "T1": {
+        "id": "T1",
+        "tipo": "voladizo",
+        "longitud": 2.0,
+        "apoyo_izq": null,
+        "apoyo_der": "A",
+        "armadura_calculada": {
+          "barras_inferior": [],
+          "barras_superior_izq": [
+            {
+              "diametro_mm": 12,
+              "cantidad": 2,
+              "area_total_mm2": 326.79999999999995,
+              "ancho_ocupado_mm": 46,
+              "filas": 1,
+              "area_aux_superior": 100.6,
+              "area_aux_inferior": 157.0,
+              "diametro": 12,
+              "tipo": "principal",
+              "zona": "superior",
+              "desde": 0.0,
+              "hasta": 2.0,
+              "tramo": "T1"
+            }
+          ],
+          "barras_superior_der": [],
+          "As_necesaria": 314.1143111249705,
+          "Mn_voladizo_kNm": 71.57638863698816,
+          "h_util_m": 0.56,
+          "fy_MPa": 420
+        },
+        "armadura_corte_calculada": {
+          "armadura_corte": {
+            "separacion_mm": 100,
+            "tipo_estribo": "2Ø6",
+            "Asv_mm2_por_metro": 0.7,
+            "modo": "mínima"
+          },
+          "posicion_max_corte": 2.0
+        },
+        "armadura_valida": true,
+        "inferior_es_central": false,
+        "zona_extendida": true
+      },
+      "T2": {
+        "id": "T2",
+        "tipo": "tramo",
+        "longitud": 6.0,
+        "apoyo_izq": "A",
+        "apoyo_der": "B",
+        "armadura_calculada": {
+          "barras_inferior": [
+            {
+              "diametro_mm": 12,
+              "cantidad": 2,
+              "area_total_mm2": 383.2,
+              "ancho_ocupado_mm": 46,
+              "filas": 1,
+              "area_aux_superior": 100.6,
+              "area_aux_inferior": 157.0,
+              "diametro": 12,
+              "tipo": "principal",
+              "zona": "inferior"
+            }
+          ],
+          "barras_superior_izq": [
+            {
+              "diametro_mm": 12,
+              "cantidad": 2,
+              "area_total_mm2": 326.79999999999995,
+              "ancho_ocupado_mm": 46,
+              "filas": 1,
+              "area_aux_superior": 100.6,
+              "area_aux_inferior": 157.0,
+              "diametro": 12,
+              "tipo": "principal",
+              "zona": "superior_izq"
+            }
+          ],
+          "barras_superior_der": [
+            {
+              "diametro_mm": 10,
+              "cantidad": 4,
+              "area_total_mm2": 414.6,
+              "ancho_ocupado_mm": 106,
+              "filas": 1,
+              "area_aux_superior": 100.6,
+              "area_aux_inferior": 157.0,
+              "diametro": 10,
+              "tipo": "principal",
+              "zona": "superior_der"
+            }
+          ],
+          "As_necesaria_pos_mm2": 321.2497538266962,
+          "As_necesaria_neg_izq_mm2": 314.1143111249705,
+          "As_necesaria_neg_der_mm2": 358.67711215799517,
+          "Mn_pos_kNm": 75.55794210003894,
+          "Mn_neg_izq_kNm": 73.87968597659307,
+          "Mn_neg_der_kNm": 84.36085677956046,
+          "h_util_m": 0.56,
+          "fy_MPa": 420
+        },
+        "armadura_corte_calculada": {
+          "armadura_corte": {
+            "separacion_mm": 200,
+            "tipo_estribo": "2Ø6",
+            "Asv_mm2_por_metro": 282.6,
+            "modo": "resistencia"
+          },
+          "posicion_max_corte": 6.0
+        },
+        "armadura_valida": true,
+        "inferior_es_central": true
+      },
+      "T3": {
+        "id": "T3",
+        "tipo": "tramo",
+        "longitud": 7.0,
+        "apoyo_izq": "B",
+        "apoyo_der": "C",
+        "armadura_calculada": {
+          "barras_inferior": [
+            {
+              "diametro_mm": 12,
+              "cantidad": 2,
+              "area_total_mm2": 383.2,
+              "ancho_ocupado_mm": 46,
+              "filas": 1,
+              "area_aux_superior": 100.6,
+              "area_aux_inferior": 157.0,
+              "diametro": 12,
+              "tipo": "principal",
+              "zona": "inferior"
+            }
+          ],
+          "barras_superior_izq": [
+            {
+              "diametro_mm": 10,
+              "cantidad": 4,
+              "area_total_mm2": 414.6,
+              "ancho_ocupado_mm": 106,
+              "filas": 1,
+              "area_aux_superior": 100.6,
+              "area_aux_inferior": 157.0,
+              "diametro": 10,
+              "tipo": "principal",
+              "zona": "superior_izq"
+            }
+          ],
+          "barras_superior_der": [
+            {
+              "diametro_mm": 12,
+              "cantidad": 2,
+              "area_total_mm2": 326.79999999999995,
+              "ancho_ocupado_mm": 46,
+              "filas": 1,
+              "area_aux_superior": 100.6,
+              "area_aux_inferior": 157.0,
+              "diametro": 12,
+              "tipo": "principal",
+              "zona": "superior_der"
+            }
+          ],
+          "As_necesaria_pos_mm2": 336.53802966850714,
+          "As_necesaria_neg_izq_mm2": 358.67711215799517,
+          "As_necesaria_neg_der_mm2": 314.1143111249705,
+          "Mn_pos_kNm": 79.15374457803289,
+          "Mn_neg_izq_kNm": 84.36085677956046,
+          "Mn_neg_der_kNm": 73.87968597659307,
+          "h_util_m": 0.56,
+          "fy_MPa": 420
+        },
+        "armadura_corte_calculada": {
+          "armadura_corte": {
+            "separacion_mm": 100,
+            "tipo_estribo": "2Ø6",
+            "Asv_mm2_por_metro": 0.7,
+            "modo": "mínima"
+          },
+          "posicion_max_corte": 0.0
+        },
+        "armadura_valida": true,
+        "inferior_es_central": true
+      },
+      "T4": {
+        "id": "T4",
+        "tipo": "tramo",
+        "longitud": 5.0,
+        "apoyo_izq": "C",
+        "apoyo_der": "D",
+        "armadura_calculada": {
+          "barras_inferior": [
+            {
+              "diametro_mm": 12,
+              "cantidad": 2,
+              "area_total_mm2": 383.2,
+              "ancho_ocupado_mm": 46,
+              "filas": 1,
+              "area_aux_superior": 100.6,
+              "area_aux_inferior": 157.0,
+              "diametro": 12,
+              "tipo": "principal",
+              "zona": "inferior"
+            }
+          ],
+          "barras_superior_izq": [
+            {
+              "diametro_mm": 12,
+              "cantidad": 2,
+              "area_total_mm2": 326.79999999999995,
+              "ancho_ocupado_mm": 46,
+              "filas": 1,
+              "area_aux_superior": 100.6,
+              "area_aux_inferior": 157.0,
+              "diametro": 12,
+              "tipo": "principal",
+              "zona": "superior_izq"
+            }
+          ],
+          "barras_superior_der": [
+            {
+              "diametro_mm": 12,
+              "cantidad": 2,
+              "area_total_mm2": 326.79999999999995,
+              "ancho_ocupado_mm": 46,
+              "filas": 1,
+              "area_aux_superior": 100.6,
+              "area_aux_inferior": 157.0,
+              "diametro": 12,
+              "tipo": "principal",
+              "zona": "superior_der"
+            }
+          ],
+          "As_necesaria_pos_mm2": 314.1143111249705,
+          "As_necesaria_neg_izq_mm2": 314.1143111249705,
+          "As_necesaria_neg_der_mm2": 314.1143111249705,
+          "Mn_pos_kNm": 73.87968597659307,
+          "Mn_neg_izq_kNm": 73.87968597659307,
+          "Mn_neg_der_kNm": 73.87968597659307,
+          "h_util_m": 0.56,
+          "fy_MPa": 420
+        },
+        "armadura_corte_calculada": {
+          "armadura_corte": {
+            "separacion_mm": 100,
+            "tipo_estribo": "2Ø6",
+            "Asv_mm2_por_metro": 0.7,
+            "modo": "mínima"
+          },
+          "posicion_max_corte": 0.0
+        },
+        "armadura_valida": true,
+        "inferior_es_central": true
+      }
+    },
+    "apoyos": {
+      "A": {
+        "tipo_apoyo": "simple",
+        "izq": "T1",
+        "der": "T2"
+      },
+      "B": {
+        "tipo_apoyo": "empotramiento",
+        "izq": "T2",
+        "der": "T3"
+      },
+      "C": {
+        "tipo_apoyo": "empotramiento",
+        "izq": "T3",
+        "der": "T4"
+      },
+      "D": {
+        "tipo_apoyo": "simple",
+        "izq": "T4",
+        "der": null
+      }
+    },
+    "cargas_por_tramo": {
+      "T1": {
+        "cargas_distribuidas": [
+          {
+            "intensidad": 29.4,
+            "longitud": 2.0,
+            "componentes": [
+              "Q1"
+            ],
+            "detalle_componentes": [
+              "Losa1 (reacción B)"
+            ]
+          }
+        ],
+        "cargas_puntuales": [],
+        "momentos": []
+      },
+      "T2": {
+        "cargas_distribuidas": [
+          {
+            "intensidad": 29.4,
+            "longitud": 6.0,
+            "componentes": [
+              "Q1"
+            ],
+            "detalle_componentes": [
+              "Losa1 (reacción B)"
+            ]
+          }
+        ],
+        "cargas_puntuales": [],
+        "momentos": []
+      },
+      "T3": {
+        "cargas_distribuidas": [
+          {
+            "intensidad": 14.7,
+            "longitud": 7.0,
+            "componentes": [
+              "Q2"
+            ],
+            "detalle_componentes": [
+              "Losa1 (reacción A)"
+            ]
+          }
+        ],
+        "cargas_puntuales": [
+          {
+            "valor": 39.2,
+            "posicion": 2.0,
+            "componentes": [
+              "P1"
+            ]
+          }
+        ],
+        "momentos": []
+      },
+      "T4": {
+        "cargas_distribuidas": [
+          {
+            "intensidad": 29.4,
+            "longitud": 5.0,
+            "componentes": [
+              "Q3"
+            ],
+            "detalle_componentes": [
+              "Losa1 (reacción B)"
+            ]
+          }
+        ],
+        "cargas_puntuales": [],
+        "momentos": []
+      }
+    },
+    "resultados_calculo": {
+      "A": {
+        "momento": {
+          "izq": 58.8,
+          "der": -58.8
+        },
+        "reacciones": {
+          "izq": 58.8,
+          "der": 85.847
+        }
+      },
+      "B": {
+        "momento": {
+          "izq": 72.918,
+          "der": -72.918
+        },
+        "reacciones": {
+          "izq": 90.553,
+          "der": 82.351
+        }
+      },
+      "C": {
+        "momento": {
+          "izq": 52.608,
+          "der": -52.608
+        },
+        "reacciones": {
+          "izq": 59.749,
+          "der": 79.698
+        }
+      },
+      "D": {
+        "momento": {
+          "izq": 21.618,
+          "der": -21.618
+        },
+        "reacciones": {
+          "izq": 67.302,
+          "der": 0.0
+        }
+      }
+    },
+    "momentos_tramo": {
+      "T1": {
+        "momento_tramo": -58.8,
+        "x_momento_tramo": 2.0,
+        "posiciones_cero": []
+      },
+      "T2": {
+        "momento_tramo": 64.99608682652925,
+        "x_momento_tramo": 2.919967185592185,
+        "posiciones_cero": [
+          0.8101990321651084,
+          5.021288304731854
+        ]
+      },
+      "T3": {
+        "momento_tramo": 68.0396037969262,
+        "x_momento_tramo": 2.935467723414152,
+        "posiciones_cero": [
+          0.9819608151575662,
+          5.973779842006071
+        ]
+      },
+      "T4": {
+        "momento_tramo": 54.934520173537955,
+        "x_momento_tramo": 2.710819814036726,
+        "posiciones_cero": [
+          0.7886880825726578,
+          4.634437089935488
+        ]
+      }
+    }
+  }
+}

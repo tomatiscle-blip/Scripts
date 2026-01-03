@@ -1,0 +1,119 @@
+{
+    "PB": {
+        "losas": {
+            "Losa1": {
+                "reacciones": {
+                    "valor_A": {
+                        "valor": 14.7,
+                        "unidad": "kN/m"
+                    },
+                    "valor_B": {
+                        "valor": 29.4,
+                        "unidad": "kN/m"
+                    },
+                    "momento_voladizo": {
+                        "valor": 1.5,
+                        "unidad": "kNm"
+                    }
+                }
+            }
+        },
+        "vigas": {
+            "V0-1": {
+                "tipo_carga": "puntual",
+                "reacciones": {
+                    "A": {
+                        "reaccion_total_kN": {
+                            "valor": 144.647,
+                            "unidad": "kN"
+                        },
+                        "momento_kNm": {
+                            "izq": 58.8,
+                            "der": -58.8
+                        }
+                    },
+                    "B": {
+                        "reaccion_total_kN": {
+                            "valor": 172.904,
+                            "unidad": "kN"
+                        },
+                        "momento_kNm": {
+                            "izq": 72.918,
+                            "der": -72.918
+                        }
+                    },
+                    "C": {
+                        "reaccion_total_kN": {
+                            "valor": 139.447,
+                            "unidad": "kN"
+                        },
+                        "momento_kNm": {
+                            "izq": 52.608,
+                            "der": -52.608
+                        }
+                    },
+                    "D": {
+                        "reaccion_total_kN": {
+                            "valor": 67.302,
+                            "unidad": "kN"
+                        },
+                        "momento_kNm": {
+                            "izq": 21.618,
+                            "der": -21.618
+                        }
+                    }
+                }
+            }
+        },
+        "cubiertas": {
+            "TB-1": {
+                "categoria": "cubierta",
+                "tipo_carga": "",
+                "frecuencia_carga": 1.0,
+                "reacciones": {}
+            },
+            "TB-2": {
+                "categoria": "cubierta",
+                "tipo_carga": "",
+                "frecuencia_carga": 1.0,
+                "reacciones": {}
+            }
+        }
+    },
+    "1P": {
+        "cubiertas": {
+            "TB-3": {
+                "tipo_carga": "puntual",
+                "frecuencia_carga": 0.8,
+                "reacciones": {
+                    "A1": {
+                        "valor": 9.58,
+                        "unidad": "kN"
+                    },
+                    "A2": {
+                        "valor": 9.34,
+                        "unidad": "kN"
+                    },
+                    "A3": {
+                        "valor": 8.99,
+                        "unidad": "kN"
+                    }
+                }
+            },
+            "T1-1": {
+                "tipo_carga": "puntual",
+                "frecuencia_carga": 0.8,
+                "reacciones": {
+                    "A1": {
+                        "valor": 8.76,
+                        "unidad": "kN"
+                    },
+                    "A2": {
+                        "valor": 8.76,
+                        "unidad": "kN"
+                    }
+                }
+            }
+        }
+    }
+}

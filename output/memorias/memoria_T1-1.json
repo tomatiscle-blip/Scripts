@@ -1,0 +1,93 @@
+{
+    "cubierta": {
+        "categoria": "6",
+        "codigo_subcategoria": "6.01",
+        "subcategoria": {
+            "nombre": "Chapa N25 + correas",
+            "computo": {
+                "TB-1": {
+                    "m2": 0.0,
+                    "materiales": {}
+                },
+                "TB-2": {
+                    "m2": 0.0,
+                    "materiales": {}
+                },
+                "TB-3": {
+                    "m2": 142.43,
+                    "materiales": {
+                        "cantidad_chapas": 12,
+                        "largo_chapa": 12.07,
+                        "cantidad_perfil": 17,
+                        "ml_perfil": 200.6,
+                        "tipo_perfil": "C100"
+                    }
+                },
+                "T1-1": {
+                    "m2": 20.12,
+                    "materiales": {
+                        "cantidad_chapas": 4,
+                        "largo_chapa": 5.03,
+                        "cantidad_perfil": 8,
+                        "ml_perfil": 32.0,
+                        "tipo_perfil": ""
+                    }
+                }
+            }
+        },
+        "nombre_techo": "T1-1",
+        "accion": "nuevo"
+    },
+    "seleccion_materiales": {
+        "cubierta": "Chapa_N25",
+        "cielorraso": "Yeso_suspendido",
+        "aislante": "Poliestireno"
+    },
+    "carga_total": 4.38,
+    "datos_techo": {
+        "Lc": 4.0,
+        "largo_chapa": 5.0,
+        "inclinacion": 6.0,
+        "frecuencia_carga": 0.8,
+        "cantidad_apoyos": 0,
+        "posiciones_apoyos": [],
+        "largo_real": 5.03,
+        "cantidad_chapas": 4,
+        "cantidad_cabios": 8,
+        "metros_lineales_cabios": 40.22
+    },
+    "calculo_cabio": {
+        "longitudes_tramos": [
+            4.0
+        ],
+        "momentos_maximos": [
+            8.76
+        ],
+        "reacciones_aprox": [
+            8.76,
+            8.76
+        ],
+        "tramo_critico": {
+            "id": 1,
+            "longitud": 4.0,
+            "momento_maximo": 8.76,
+            "reaccion": 8.76
+        }
+    },
+    "perfil_seleccionado": "C100",
+    "reacciones": {
+        "nivel_techo": "1P",
+        "tipo_carga": "puntual",
+        "frecuencia_carga": 0.8,
+        "reacciones_por_apoyo": {
+            "A1": {
+                "valor": 8.76,
+                "unidad": "kN"
+            },
+            "A2": {
+                "valor": 8.76,
+                "unidad": "kN"
+            }
+        }
+    }
+}

@@ -1,0 +1,44 @@
+{
+  "V0-1": {
+    "Q1": {
+      "total": {
+        "tipo": "distribuida",
+        "distribuida": {
+          "valor": 29.4,
+          "unidad": "kN/m"
+        },
+        "componentes": [
+          "Losa1 (reacción B)"
+        ]
+      }
+    },
+    "Q2": {
+      "total": {
+        "tipo": "distribuida",
+        "distribuida": {
+          "valor": 14.7,
+          "unidad": "kN/m"
+        },
+        "componentes": [
+          "Losa1 (reacción A)"
+        ]
+      }
+    },
+    "Q3": {
+      "total": {
+        "tipo": "distribuida",
+        "distribuida": {
+          "valor": 29.4,
+          "unidad": "kN/m"
+        },
+        "componentes": [
+          "Losa1 (reacción B)"
+        ]
+      }
+    },
+    "P1": {
+      "tipo": "puntual",
+      "valor": 39.2
+    }
+  }
+}
